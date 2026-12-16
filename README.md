@@ -37,7 +37,7 @@ I hold a Master's in Computer Science from the **University of California, Davis
 
 I love open source and enjoy solving technically challenging problems at scale.
 
-- 💻 Daily drivers: `C++`, `Python`, `Kubernetes`, `Docker`, and `Anyscale Ray`
+- 💻 Daily drivers: `C++`, `Python`, `Kubernetes`, `Docker`, and `Ray`
 - 🔭 Currently building distributed infrastructure for agentic AI
 - 🌱 Passionate about systems engineering and open source
 - 💬 Talk to me about distributed systems, databases, AI infrastructure, movies, philosophy, and history
